@@ -1,3 +1,7 @@
-CREATE TABLE users (
-    id 
-)
+-- CREATE TABLE users (
+--     id SERIAL PRIMARY KEY
+--     full_name VARCHAR(255) not null
+--     email VARCHAR(120) unique
+--     password TEXT
+--     created_at timestamp 
+-- )
